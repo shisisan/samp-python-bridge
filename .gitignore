@@ -1,0 +1,17 @@
+build/
+test/plugins/*.dll
+test/plugins/*.so
+test/gamemodes/*.amx
+test/server/
+test/samp-server*
+test/announce
+test/samp03*
+test/npcmodes/
+test/scriptfiles/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+python/.env
+python/venv/

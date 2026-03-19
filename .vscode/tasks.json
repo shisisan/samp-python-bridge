@@ -1,0 +1,21 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "cmake-configure",
+            "type": "shell",
+            "command": "cmake",
+            "args": ["-B", "build", "-A", "Win32"],
+            "group": "build",
+            "presentation": { "reveal": "always" }
+        },
+        {
+            "label": "build",
+            "type": "shell",
+            "command": "cmake",
+            "args": ["--build", "build", "--config", "Release"],
+            "group": { "kind": "build", "isDefault": true },
+            "presentation": { "reveal": "always" }
+        }
+    ]
+}

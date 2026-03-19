@@ -1,0 +1,35 @@
+{
+    "configurations": [
+        {
+            "name": "Win32",
+            "includePath": [
+                "${workspaceFolder}/src",
+                "${workspaceFolder}/lib/samp-plugin-sdk",
+                "${workspaceFolder}/lib/samp-plugin-sdk/amx",
+                "${workspaceFolder}/lib/plugin-natives",
+                "${env:ZMQ_ROOT}/include"
+            ],
+            "defines": [
+                "_CRT_SECURE_NO_WARNINGS",
+                "WIN32"
+            ],
+            "cppStandard": "c++17",
+            "intelliSenseMode": "windows-msvc-x86"
+        },
+        {
+            "name": "Linux",
+            "includePath": [
+                "${workspaceFolder}/src",
+                "${workspaceFolder}/lib/samp-plugin-sdk",
+                "${workspaceFolder}/lib/samp-plugin-sdk/amx",
+                "${workspaceFolder}/lib/plugin-natives",
+                "/usr/include"
+            ],
+            "defines": ["LINUX"],
+            "cppStandard": "c++17",
+            "intelliSenseMode": "linux-gcc-x86",
+            "compilerArgs": ["-m32"]
+        }
+    ],
+    "version": 4
+}

@@ -1,0 +1,14 @@
+{
+    "entry": "test",
+    "output": "test/gamemodes/test.amx",
+    "dependencies": [
+        "Southclaws/samp-stdlib",
+        "YSI-Includes/YSI-Includes"
+    ],
+    "builds": [
+        {
+            "name": "debug",
+            "args": ["-d3", "-;+", "-(+", "-Z+"]
+        }
+    ]
+}
